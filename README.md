@@ -266,3 +266,5 @@
 | 131 | 1477. Find Two Non-overlapping Sub-arrays Each With Target Sum | LeetCode | Sliding Window | Medium | C++ |
 
 | 132 | 1298. Maximum Candies You Can Get from Boxes | LeetCode | Breadth-First Search | Hard | C++ |
+
+| 133 | 2076. Process Restricted Friend Requests | LeetCode | Union-Find | Hard | C++ |
