@@ -268,3 +268,5 @@
 | 132 | 1298. Maximum Candies You Can Get from Boxes | LeetCode | Breadth-First Search | Hard | C++ |
 
 | 133 | 2076. Process Restricted Friend Requests | LeetCode | Union-Find | Hard | C++ |
+
+| 134 | 799. Champagne Tower | LeetCode | bits | Medium | C++ |
